@@ -17,6 +17,7 @@ Small, rigorous experiments in AI agents and LLM infrastructure. Each project in
 | [flight-recorder](projects/flight-recorder) ([live demo](https://dhwanildesai.github.io/ai-lab/flight-recorder/)) | Record/replay and diff LLM agent runs deterministically, offline |
 | [tool-description-fuzzer](projects/tool-description-fuzzer) | Wording shifts tool-selection accuracy by up to 31 points on simulated selectors, but not at all on Claude Haiku 5.5 (768 real calls; ceiling effect) |
 | [injection-canary-harness](projects/injection-canary-harness) | Split canaries score obedience without a judge; literal canaries flag a quote-only agent as 100% compromised. Plan-then-execute blocks injected tool calls but not injected answer text (simulated agents) |
+| [cost-aware-router](projects/cost-aware-router) | A router learned from eval results saves 2.6–3.1x what a random small/large split saves at equal accuracy, but a quality target met on the calibration split held on fresh data in only 32–41 of 50 seeds (simulated eval sets) |
 <!-- INDEX:END -->
 
 ## Conventions
